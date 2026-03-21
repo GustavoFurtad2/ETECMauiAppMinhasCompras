@@ -15,6 +15,5 @@ namespace ETECMauiAppMinhasCompras.Models
         public double Quantidade { get; set; }
         public double Preco { get; set; }
 
-
     }
 }
